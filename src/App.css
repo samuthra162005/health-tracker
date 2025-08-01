@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+}
+
+.book-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  gap: 30px;
+}
+
+.book-page {
+  width: 45%;
+  background: #fff;
+  border: 2px solid #cfcfcf;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 25px;
+  border-radius: 12px;
+  height: auto;
+  min-height: 500px;
+}
+
+.left h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.datetime {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 5px;
+}
+
+.quote {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 15px;
+  background: #e9f5ff;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.alert-msg {
+  margin-top: 12px;
+  font-weight: bold;
+  color: red;
+  background: #ffe6e6;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.entry-box {
+  background: #f9f9f9;
+  border-left: 4px solid #4CAF50;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}

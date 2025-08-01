@@ -1,0 +1,126 @@
+body {
+  background-color: #020202;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.app {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #2b6cb0;
+}
+
+.health-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.health-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.health-form input {
+  padding: 10px;
+  width: 45%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.health-form button {
+  padding: 10px 16px;
+  background: #38a169;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.health-form button:hover {
+  background: #2f855a;
+}
+
+.health-list {
+  text-align: left;
+}
+
+.health-item {
+  background: #e6fffa;
+  border-left: 5px solid #319795;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.details p {
+  margin: 6px 0;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+  color: #718096;
+}
+
+.live-clock {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #4a5568;
+}
+
+.live-clock span {
+  font-weight: bold;
+  color: #2b6cb0;
+}
+
+.stopwatch {
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #4a5568;
+}
+
+.stopwatch span {
+  font-weight: bold;
+  color: #38a169;
+}
+
+.stopwatch-buttons {
+  margin-top: 10px;
+}
+
+.stopwatch-buttons button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: #38a169;
+  color: white;
+}
+
+.stopwatch-buttons button:hover {
+  background-color: #2f855a;
+}
